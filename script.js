@@ -77,7 +77,7 @@ function montarBuild(){
   return;
  }
 
- const pontos=(nivel-1)*3;
+ const pontos=nivel*3;
  const percentuais=builds[fruta][estilo];
 
  const nomes=["Soco","Defesa","Espada","Fruta"];
